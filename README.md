@@ -30,3 +30,7 @@ silence-audit --alertmanager http://localhost:9093 --max-age 30d --flag-never-ex
 ## License
 
 MIT
+
+---
+
+Archived on 2026-11-05. The idea moved to [prom-alert-lint](https://github.com/moveeeax/prom-alert-lint/issues/2).
